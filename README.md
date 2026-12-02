@@ -3,6 +3,17 @@ A research project exploring binary classification of Alzheimer’s disease (AD)
 
 > **Research disclaimer:** This project is for academic and educational research only. It is not a medical device and must not be used to diagnose Alzheimer’s disease or make clinical decisions.
 
+## Table of Contents
+- Project Overview
+- Objectives
+- Methodology
+- Best Experiment Results
+- Repository Structure
+- Software and Libraries
+- Dataset and Reproducibility Notes
+- Limitations
+- Acknowledgement
+
 ## Project Overview
 Alzheimer’s disease can affect a person's brain memory, thinking ablity, and daily activities. This project investigates whether a deep-learning model can distinguish MRI scans associated with Alzheimer’s disease from scans associated with cognitively normal subjects.
 
