@@ -218,3 +218,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Model checkpoints and weights
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.keras
+
+# Large datasets
+data/
+dataset/
+datasets/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated outputs
+outputs/
+results/
